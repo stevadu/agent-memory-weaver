@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-memory-weaver"
+version = "0.1.0"
+description = "Long-term multimodal memory scaffold for agent research"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Sterling Du"}]
+
+[project.scripts]
+agent-memory-weaver = "agent_memory_weaver.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
