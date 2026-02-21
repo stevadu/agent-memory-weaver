@@ -46,3 +46,6 @@ Retrieval score is a weighted sum of:
 - Add cross-session memory graph links
 - Add modality-specific salience heads
 - Add memory compaction and snapshotting
+
+## Notes
+Best used as a prototype before integrating production vector DBs.
